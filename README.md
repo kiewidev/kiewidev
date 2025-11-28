@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hey there 👋
 
-<!--
-**kiewidev/kiewidev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Mika**, a business informatics student and developer from Germany.  
+Online I go by **`kiewidev`**.
 
-Here are some ideas to get you started:
+I like building systems where **technology, business and markets** meet – sometimes in code, sometimes in processes or architectures.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What I like to work on
+
+- 🧩 Software engineering and system design  
+- ⚙️ Automation and digital workflows that remove manual steps  
+- 📈 Trading tools and analytics (scanners, dashboards, performance views)  
+- 🧾 SAP and digital transformation focused on processes, data and systems  
+
+---
+
+### Tech toolbox
+
+_Not everything, just what I use most:_
+
+- **Languages:** Python, JavaScript/TypeScript, Java, C, SQL  
+- **Backend & APIs:** FastAPI, Supabase, REST, WebSockets  
+- **Frontend:** React, Vite  
+- **Data:** PostgreSQL, MariaDB/MySQL  
+- **Infra & workflow:** Docker, Git, CI/CD
+
+---
+
+### What I am currently building
+
+- 🧪 A **trading analytics platform** to import trades, tag them and analyze performance  
+- 📚 A **personal knowledge system** for uni and projects
+
+---
+
+### How I think
+
+- I like turning vague ideas into **clear processes and tools**  
+- I care more about **robust systems** than flashy features  
+
+If you are into trading, automation or systems, feel free to reach out or star whatever looks interesting ✨ 
+
+If you are into trading, automation, systems or digital transformation, feel free to reach out or star whatever looks interesting ✨
