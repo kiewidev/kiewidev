@@ -20,18 +20,19 @@ I like building systems where **technology, business and markets** meet – some
 
 _Not everything, just what I use most:_
 
-- **Languages:** Python, JavaScript/TypeScript, Java, C, SQL  
-- **Backend & APIs:** FastAPI, Supabase, REST, WebSockets  
-- **Frontend:** React, Vite  
-- **Data:** PostgreSQL, MariaDB/MySQL  
+- **Languages:** Python, JavaScript, Java, C, SQL  
+- **Backend & APIs:** FastAPI, Supabase
+- **Frontend:** React, HTML, CSS, Vite  
+- **Data:** PostgreSQL, MongoDB 
 - **Infra & workflow:** Docker, Git, CI/CD
 
 ---
 
 ### What I am currently building
 
-- 🧪 A **trading analytics platform** to import trades, tag them and analyze performance  
-- 📚 A **personal knowledge system** for uni and projects
+- 🧪 A trading analytics platform to import trades, tag them and analyze performance  
+- 🗂 A virtual ai assistent for uni lectures
+- 📚 Small uni-projects in Software Engineering
 
 ---
 
