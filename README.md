@@ -4,6 +4,7 @@ I'm **Mika**, a business informatics student and developer from Germany.
 Online I go by **`kiewidev`**.
 
 I like building systems where **technology, business and markets** meet – sometimes in code, sometimes in processes or architectures.
+I mostly use my private git, so here is not so much going on :D
 
 ---
 
